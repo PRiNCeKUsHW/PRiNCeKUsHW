@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=210&section=header&text=Anuj%20Kumar%20Kushwaha&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Python%20Engineer%20%C2%B7%20AI%20Engineer%20%C2%B7%20Forward%20Deployed%20mindset&descSize=17&descAlignY=56" width="100%" alt="Anuj Kumar Kushwaha — Python Engineer, AI Engineer, Forward Deployed mindset">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=210&section=header&text=Anuj%20Kumar%20Kushwaha&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Python%20Backend%20Engineer%20%C2%B7%20AI%20Engineer%20%C2%B7%20Forward%20Deployed%20mindset&descSize=17&descAlignY=56" width="100%" alt="Anuj Kumar Kushwaha — Python Backend Engineer, AI Engineer, Forward Deployed mindset">
 
-<a href="https://github.com/PRiNCeKUsHW"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+take+a+messy+real-world+problem+%E2%86%92+ship+a+working+system;Python+%2B+Django+REST+APIs%2C+tested+and+deployed;Models+that+leave+the+notebook+and+serve+real+users;Satellite+imagery+%2B+LiDAR+data+by+day+(TCS);Next%3A+LLM+apps%2C+RAG+and+AI+agents+in+production" alt="Typing animation: I take a messy real-world problem and ship a working system"></a>
+<a href="https://github.com/PRiNCeKUsHW"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+take+a+messy+real-world+problem+%E2%86%92+ship+a+working+system;Django%2C+DRF+and+FastAPI+services%2C+tested+and+deployed;LLM+pipelines%3A+Whisper+%E2%86%92+Gemini+%E2%86%92+Celery+workers;Teaching+AI+agents+in+Python%2C+module+by+module;Satellite+imagery+%2B+LiDAR+data+by+day+(TCS)" alt="Typing animation: I take a messy real-world problem and ship a working system"></a>
 
-<a href="https://github.com/PRiNCeKUsHW/marginalia"><img alt="Latest build: Marginalia" src="https://img.shields.io/badge/latest%20build-Marginalia-58a6ff?style=flat-square&labelColor=0d1117"></a>
+<a href="https://github.com/PRiNCeKUsHW/clipforge"><img alt="Latest build: ClipForge" src="https://img.shields.io/badge/latest%20build-ClipForge-58a6ff?style=flat-square&labelColor=0d1117"></a>
 <a href="https://www.linkedin.com/in/anuj-kushwaha-76b659210/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=4493f8"></a>
 <a href="mailto:anuj.kush03@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=ea4335"></a>
 <a href="https://portfolio-site-bk5i.onrender.com/"><img alt="Portfolio site" src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=render&logoColor=ffffff"></a>
@@ -19,25 +19,30 @@
 
 ```python
 class Anuj:
-    role       = "Python Engineer → AI Engineer / Forward Deployed Engineer"
+    role       = "Python Backend Engineer → AI Engineer / Forward Deployed Engineer"
     day_job    = "GIS Analyst @ TCS — satellite imagery & LiDAR for autonomous-vehicle maps"
     education  = "B.Tech IT, MMMUT Gorakhpur (2024)"
-    builds     = ["Django REST APIs", "Flutter clients", "ML models behind real UIs"]
+    builds     = ["Django / DRF APIs", "FastAPI + Celery pipelines",
+                  "LLM features (Gemini, Claude API)", "Flutter clients"]
     habit      = "ship it, test it, deploy it — then fix what real users hit"
-    exploring  = ["LLM apps", "RAG", "AI agents", "FastAPI"]
+    exploring  = ["RAG", "MCP servers", "LangGraph", "agent evals"]
 
     def ask_me_about(self):
-        return ["DRF + JWT auth", "Postgres pooler gotchas", "taking a model out of the notebook"]
+        return ["DRF + JWT auth", "retry-safe background jobs",
+                "Postgres pooler gotchas", "taking a model out of the notebook"]
 ```
 
-Most of what lives here is a **complete application rather than an exercise**. **Marginalia** is a
-writing platform in two halves — a Flutter client and a Django REST API on Postgres — deployed,
-documented with Swagger, and covered by **109 API tests + 35 widget tests**. **HireHorizon** began as
-a Flask blog and was rewritten as five Django apps carrying feeds, follows, messaging and notifications.
+Most of what lives here is a **complete application rather than an exercise**. **ClipForge** turns a
+long video into scored vertical clips: a FastAPI API, Celery workers for Whisper transcription and
+Gemini highlight picking, a Remotion renderer and a Next.js front end, tested in CI against Postgres.
+**Marginalia** is a writing platform in two halves, a Flutter client and a Django REST API on Postgres,
+covered by **109 API tests + 35 widget tests**. **EduLearn** runs on Vercel with Neon Postgres and
+Google sign-in, and **FlatSplit** splits a flat's bills on the home WiFi with no internet at all.
 
-The other half is applied ML: Keras CNNs that ended up **behind Flask forms instead of stopping at the
-notebook**, plus scikit-learn work on sonar, spam and diabetes data. By day I work on geospatial data
-pipelines — satellite imagery and LiDAR feeding HD maps for autonomous vehicles.
+On the AI side I'm writing **AI Agents with Python 2026**, an 18-module course whose projects
+call the Claude API, ship with tests and also run offline against a fake API. Earlier work put Keras
+CNNs **behind Flask forms instead of stopping at the notebook**. By day I work on geospatial data
+pipelines: satellite imagery and LiDAR feeding HD maps for autonomous vehicles.
 
 ---
 
@@ -52,6 +57,8 @@ I gravitate to the unglamorous parts that decide whether a thing works *in the f
 - 📮 **Host blocks SMTP?** Marginalia sends sign-up codes over an HTTP mail API instead.
 - 🐘 **Free-tier Postgres dropping connections?** Pooler-aware DB settings, picked on purpose.
 - 📱 **No server budget?** HireHorizon self-hosts from an Android phone under Termux behind a Cloudflare tunnel.
+- 🔁 **A worker dies mid-video?** Every ClipForge stage is idempotent and retried, and fails with a readable message.
+- 📶 **No internet in the flat?** FlatSplit runs on one machine on the LAN and makes UPI QR codes offline.
 - 🧩 **New file format next month?** File Diff Engine keeps parsers in a registry — one function, one dict entry.
 
 ---
@@ -60,21 +67,22 @@ I gravitate to the unglamorous parts that decide whether a thing works *in the f
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,django,flask,postgres,sqlite,supabase&theme=dark" alt="Python, Django, Flask, PostgreSQL, SQLite, Supabase"><br>
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,postgres,redis&theme=dark" alt="Python, Django, FastAPI, Flask, PostgreSQL, Redis"><br>
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,dart,flutter,js&theme=dark" alt="TensorFlow, scikit-learn, OpenCV, Dart, Flutter, JavaScript"><br>
-<img src="https://skillicons.dev/icons?i=git,github,linux,cloudflare,html,cpp&theme=dark" alt="Git, GitHub, Linux, Cloudflare, HTML, C++">
+<img src="https://skillicons.dev/icons?i=docker,githubactions,nextjs,cloudflare,linux,git&theme=dark" alt="Docker, GitHub Actions, Next.js, Cloudflare, Linux, Git">
 
 </div>
 
 | | |
 |:--|:--|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Dart](https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=0175C2) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=6C9BE8) ![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=649AD2) |
-| **Backend / APIs** | ![Django](https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=44B78B) ![DRF + SimpleJWT](https://img.shields.io/badge/DRF%20%2B%20SimpleJWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=D63AFF) ![Flask](https://img.shields.io/badge/Flask-0d1117?style=flat-square&logo=flask&logoColor=ffffff) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0d1117?style=flat-square&logo=sqlalchemy&logoColor=D71F00) ![Swagger](https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-0d1117?style=flat-square&logo=swagger&logoColor=85EA2D) |
-| **AI / ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-0d1117?style=flat-square&logo=keras&logoColor=D00000) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=8B7BF7) ![pandas](https://img.shields.io/badge/pandas-0d1117?style=flat-square&logo=pandas&logoColor=ffffff) |
+| **Backend / APIs** | ![Django](https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=44B78B) ![DRF + SimpleJWT](https://img.shields.io/badge/DRF%20%2B%20SimpleJWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=D63AFF) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688) ![Celery + Redis](https://img.shields.io/badge/Celery%20%2B%20Redis-0d1117?style=flat-square&logo=celery&logoColor=37814A) ![Flask](https://img.shields.io/badge/Flask-0d1117?style=flat-square&logo=flask&logoColor=ffffff) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0d1117?style=flat-square&logo=sqlalchemy&logoColor=D71F00) ![Swagger](https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-0d1117?style=flat-square&logo=swagger&logoColor=85EA2D) |
+| **AI / LLM** | ![Gemini API](https://img.shields.io/badge/Gemini%20API-0d1117?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Claude API](https://img.shields.io/badge/Claude%20API-0d1117?style=flat-square&logo=anthropic&logoColor=D97757) ![faster-whisper](https://img.shields.io/badge/faster--whisper-0d1117?style=flat-square&logo=openai&logoColor=ffffff) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0d1117?style=flat-square&logo=mediapipe&logoColor=0097A7) |
+| **ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-0d1117?style=flat-square&logo=keras&logoColor=D00000) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=8B7BF7) ![pandas](https://img.shields.io/badge/pandas-0d1117?style=flat-square&logo=pandas&logoColor=ffffff) |
 | **Geospatial (day job)** | ![Satellite imagery](https://img.shields.io/badge/Satellite%20imagery-0d1117?style=flat-square&logo=googleearth&logoColor=4285F4) ![LiDAR](https://img.shields.io/badge/LiDAR-0d1117?style=flat-square&logo=openstreetmap&logoColor=7EBC6F) ![Spatial analysis](https://img.shields.io/badge/Spatial%20analysis-0d1117?style=flat-square&logo=maplibre&logoColor=58a6ff) |
 | **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=47C5FB) ![Riverpod](https://img.shields.io/badge/Riverpod-0d1117?style=flat-square&logo=dart&logoColor=6F5CFF) ![Hive](https://img.shields.io/badge/Hive-0d1117?style=flat-square&logo=databricks&logoColor=FFB300) |
-| **Data & Shipping** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=6C9BE8) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Render](https://img.shields.io/badge/Render-0d1117?style=flat-square&logo=render&logoColor=ffffff) ![Gunicorn](https://img.shields.io/badge/Gunicorn-0d1117?style=flat-square&logo=gunicorn&logoColor=499848) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020) |
-| **Learning now** | ![LLM apps](https://img.shields.io/badge/LLM%20apps-0d1117?style=flat-square&logo=openai&logoColor=ffffff) ![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square&logo=databricks&logoColor=FF3621) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) |
+| **Data & Shipping** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=6C9BE8) ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF) ![Neon](https://img.shields.io/badge/Neon-0d1117?style=flat-square&logo=postgresql&logoColor=00E599) ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff) ![Render](https://img.shields.io/badge/Render-0d1117?style=flat-square&logo=render&logoColor=ffffff) ![Gunicorn](https://img.shields.io/badge/Gunicorn-0d1117?style=flat-square&logo=gunicorn&logoColor=499848) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020) |
+| **Learning now** | ![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square&logo=databricks&logoColor=FF3621) ![MCP](https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=anthropic&logoColor=ffffff) ![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langchain&logoColor=ffffff) ![Agent evals](https://img.shields.io/badge/Agent%20evals-0d1117?style=flat-square&logo=pytest&logoColor=0A9EDC) |
 
 ---
 
@@ -82,6 +90,21 @@ I gravitate to the unglamorous parts that decide whether a thing works *in the f
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🎬 [ClipForge](https://github.com/PRiNCeKUsHW/clipforge)
+
+Long video in, short vertical clips out. Whisper transcribes with word timestamps, Gemini picks
+and scores 5 to 10 highlights, MediaPipe face tracking reframes to 9:16, and Remotion renders
+animated captions. Clips can be edited and published to YouTube Shorts and Instagram Reels.
+
+**Tech** · FastAPI · Celery + Redis · PostgreSQL · SQLAlchemy 2 (async) · Alembic · faster-whisper · Gemini · MediaPipe · Remotion · Next.js · Docker · S3 / Cloudflare R2
+
+**AI angle** — Gemini's JSON is validated, retried once and snapped to sentence edges; every
+pipeline stage is idempotent and retried, with live progress over Server-Sent Events and
+a pytest suite in GitHub Actions against real Postgres.
+
+</td>
 <td width="50%" valign="top">
 
 ### 📝 [Marginalia](https://github.com/PRiNCeKUsHW/marginalia)
@@ -96,6 +119,54 @@ notifications, and an author dashboard with week-over-week views, likes and comm
 because SMTP is blocked, pooler-aware DB settings, **144 tests** across API and app.
 
 [![Live API docs](https://img.shields.io/badge/Live%20API%20docs-Swagger-85EA2D?style=flat-square&labelColor=0d1117&logo=swagger)](https://marginalia-hp35.onrender.com/api/docs/) <sub>free tier — give it a minute to wake</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 [EduLearn](https://github.com/PRiNCeKUsHW/Edu_learn)
+
+A Django e-learning platform where nothing is hardcoded: the admin builds the whole course
+tree (kind → class → subject → chapter → lesson) from an empty database. YouTube lessons,
+AJAX progress tracking, MCQ quizzes, threaded doubts and PDF resources.
+
+**Tech** · Django 5.2 · PostgreSQL (Neon) · Google OAuth · django-ratelimit · WhiteNoise · Vercel
+
+**FDE angle** — production builds migrate the live database but preview builds never
+do; rate limits use a database cache because serverless instances share no memory.
+
+[![Live site](https://img.shields.io/badge/Live-mathstoons.vercel.app-ffffff?style=flat-square&labelColor=0d1117&logo=vercel)](https://mathstoons.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 [FlatSplit](https://github.com/PRiNCeKUsHW/Split)
+
+Self-hosted expense splitting for a shared flat. Four split types, rent prorated by
+move-in and move-out days, food and maid split by who was actually home, settlements
+that count only once the receiver confirms, recurring bills and a monthly close.
+
+**Tech** · Django 5.2 · pytest · PWA · UPI deep links + offline QR · Gunicorn / Waitress
+
+**FDE angle** — built for the real constraint: one machine on the home WiFi, no internet
+needed, nothing leaves the house, and it finds its own LAN addresses at startup.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [AI Agents with Python 2026](https://github.com/PRiNCeKUsHW/ai-agents-python-2026)
+
+The source for my YouTube course, from Python basics to a deployed AI agent in 18 modules.
+Five modules are published (Python for AI, LLM APIs, structured outputs, agent architecture
+and tool calling) and the sixth, on agent memory, is ready. Each has a working project.
+
+**Tech** · Python 3.11 · Anthropic Claude API · pytest
+
+**AI angle** — every project ships with tests and an offline mode backed by a fake API,
+so anyone can run it without a key.
 
 </td>
 <td width="50%" valign="top">
@@ -113,63 +184,16 @@ removed), and it self-hosts from an Android phone under Termux.
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🩻 [Covid-19 Detection from X-Rays](https://github.com/PRiNCeKUsHW/covid19-detection-using-x-ray-image)
-
-A CNN trained on chest X-rays, exported to `covid.h5`, then served behind a Flask form:
-upload a scan, OpenCV resizes and normalises it, the prediction comes back on screen.
-
-**Tech** · TensorFlow / Keras · OpenCV · Flask · WTForms
-
-**AI angle** — the model doesn't stop at the notebook; it becomes something a person can use.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [File Diff Engine](https://github.com/PRiNCeKUsHW/file-compare)
-
-Upload a baseline and a current JSON, YAML or XML file and get every new, removed and
-modified entry as a filterable table plus a downloadable CSV report.
-
-**Tech** · Django · PyYAML · Gunicorn · WhiteNoise
-
-**FDE angle** — parsers live in a registry, so a new format is one function and one dict
-entry — exactly how an internal tool for a client should age.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐶 [Dog Image Classifier](https://github.com/PRiNCeKUsHW/Dog_and_classification)
-
-Trained with Keras `ImageDataGenerator`, saved as `classification.h5` and wrapped in a
-small Flask app that serves predictions from an upload.
-
-**Tech** · TensorFlow / Keras · Flask
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ [Flask Blog](https://github.com/PRiNCeKUsHW/Flask-blog)
-
-Multi-user blog with hashed-password auth, CKEditor posts, threaded comments and
-SQLAlchemy models — the app HireHorizon grew out of (its `import_legacy` command still
-migrates this database).
-
-**Tech** · Flask · SQLAlchemy · Flask-Login · Flask-WTF
-
-</td>
-</tr>
 </table>
 
-<sub>Smaller experiments: [classic ML notebooks](https://github.com/PRiNCeKUsHW/data-science-and-ml) ·
+<sub>More: [Strango](https://github.com/PRiNCeKUsHW/Strango) (FastAPI WebSocket chat + Flutter) ·
+[File Diff Engine](https://github.com/PRiNCeKUsHW/file-compare) ·
+[Covid-19 X-ray CNN](https://github.com/PRiNCeKUsHW/covid19-detection-using-x-ray-image) ·
+[dog image classifier](https://github.com/PRiNCeKUsHW/Dog_and_classification) ·
+[Flask blog](https://github.com/PRiNCeKUsHW/Flask-blog) ·
+[classic ML notebooks](https://github.com/PRiNCeKUsHW/data-science-and-ml) ·
 [spam mail detection](https://github.com/PRiNCeKUsHW/Spam-mail-prediction) ·
-[sonar rock vs. mine](https://github.com/PRiNCeKUsHW/Rock-and-mine) ·
-[diabetes prediction (SVM)](https://github.com/PRiNCeKUsHW/Diabetics-svm-ML) ·
-[Flipkart scraping](https://github.com/PRiNCeKUsHW/flipkart-scrap)</sub>
+[sonar rock vs. mine](https://github.com/PRiNCeKUsHW/Rock-and-mine)</sub>
 
 ---
 
@@ -208,7 +232,8 @@ repositories are still here; the record is not tidied up.
 
 ## 🚧 Currently Building
 
-- **Marginalia** — author dashboard and view counting, merged through pull requests.
+- **ClipForge** — the clip editor and one-click publishing to YouTube Shorts and Instagram Reels.
+- **AI Agents with Python 2026** — modules 7 to 18: reliable agents, MCP, embeddings, RAG, LangGraph, evals and deployment.
 - **AI Code Review & PR Assistant** — a GitHub App that reviews pull requests with an LLM *(next build)*.
 - **Dart & Flutter** — the newest language here, and where the next few clients are heading.
 
