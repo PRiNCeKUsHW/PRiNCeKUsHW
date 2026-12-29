@@ -4,7 +4,7 @@
 
 <a href="https://github.com/PRiNCeKUsHW"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=I+take+a+messy+real-world+problem+%E2%86%92+ship+a+working+system;Django%2C+DRF+and+FastAPI+services%2C+tested+and+deployed;LLM+pipelines%3A+Whisper+%E2%86%92+Gemini+%E2%86%92+Celery+workers;Teaching+AI+agents+in+Python%2C+module+by+module;Satellite+imagery+%2B+LiDAR+data+by+day+(TCS)" alt="Typing animation: I take a messy real-world problem and ship a working system"></a>
 
-<a href="https://github.com/PRiNCeKUsHW/clipforge"><img alt="Latest build: ClipForge" src="https://img.shields.io/badge/latest%20build-ClipForge-58a6ff?style=flat-square&labelColor=0d1117"></a>
+<a href="https://princekushw.github.io/Jet-Strom/"><img alt="Latest build: Jet Storm, play it" src="https://img.shields.io/badge/latest%20build-Jet%20Storm%20%E2%96%B6%20play-58a6ff?style=flat-square&labelColor=0d1117"></a>
 <a href="https://www.linkedin.com/in/anuj-kushwaha-76b659210/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=4493f8"></a>
 <a href="mailto:anuj.kush03@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=ea4335"></a>
 <a href="https://portfolio-site-bk5i.onrender.com/"><img alt="Portfolio site" src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=render&logoColor=ffffff"></a>
@@ -43,6 +43,10 @@ On the AI side I'm writing **AI Agents with Python 2026**, an 18-module course w
 call the Claude API, ship with tests and also run offline against a fake API. Earlier work put Keras
 CNNs **behind Flask forms instead of stopping at the notebook**. By day I work on geospatial data
 pipelines: satellite imagery and LiDAR feeding HD maps for autonomous vehicles.
+
+After hours I also build **browser games in plain JavaScript and Three.js**: **Jet Storm**, a 3D fighter
+jet shooter, **Endless Highway**, a 3D highway racer with Indian traffic, and **MathsToons**, a Class 6
+maths game with 30 levels. All three run on a phone with nothing to install.
 
 ---
 
@@ -186,7 +190,8 @@ removed), and it self-hosts from an Android phone under Termux.
 </tr>
 </table>
 
-<sub>More: [Strango](https://github.com/PRiNCeKUsHW/Strango) (FastAPI WebSocket chat + Flutter) ·
+<sub>More: [AttendVision](https://github.com/PRiNCeKUsHW/AttendVision) (face and voice attendance in Django) ·
+[Strango](https://github.com/PRiNCeKUsHW/Strango) (FastAPI WebSocket chat + Flutter) ·
 [File Diff Engine](https://github.com/PRiNCeKUsHW/file-compare) ·
 [Covid-19 X-ray CNN](https://github.com/PRiNCeKUsHW/covid19-detection-using-x-ray-image) ·
 [dog image classifier](https://github.com/PRiNCeKUsHW/Dog_and_classification) ·
@@ -194,6 +199,51 @@ removed), and it self-hosts from an Android phone under Termux.
 [classic ML notebooks](https://github.com/PRiNCeKUsHW/data-science-and-ml) ·
 [spam mail detection](https://github.com/PRiNCeKUsHW/Spam-mail-prediction) ·
 [sonar rock vs. mine](https://github.com/PRiNCeKUsHW/Rock-and-mine)</sub>
+
+---
+
+## 🎮 Games — play them in the browser
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ✈️ [Jet Storm](https://github.com/PRiNCeKUsHW/Jet-Strom)
+
+A 3D fighter jet action game. Fly through an endless river valley, switch between four weapons,
+fire homing missiles and bring down a flying fortress every third stage. Five jets to unlock.
+
+**Tech** · JavaScript · Three.js · WebGL · Web Audio · headless Node tests for the game rules
+
+[![Play Jet Storm](https://img.shields.io/badge/%E2%96%B6%20Play-Jet%20Storm-58a6ff?style=flat-square&labelColor=0d1117)](https://princekushw.github.io/Jet-Strom/)
+
+</td>
+<td width="33%" valign="top">
+
+### 🏎️ [Endless Highway](https://github.com/PRiNCeKUsHW/Endless-Highway)
+
+An endless 3D highway racer. Traffic keeps left as in India and signals before it changes lanes;
+roof guns, bombs, boss trucks, changing weather and a garage of six cars. Works offline.
+
+**Tech** · JavaScript · Three.js · custom shaders · Web Audio · gamepad and touch controls
+
+[![Play Endless Highway](https://img.shields.io/badge/%E2%96%B6%20Play-Endless%20Highway-58a6ff?style=flat-square&labelColor=0d1117)](https://princekushw.github.io/Endless-Highway/)
+
+</td>
+<td width="33%" valign="top">
+
+### 🧮 [MathsToons](https://github.com/PRiNCeKUsHW/MathsToons)
+
+A free maths game for Class 6: 30 levels across Patterns, Lines and angles, Number puzzles,
+Charts and data, and Factors and primes. Each idea is a small scene to play with.
+
+**Tech** · JavaScript · HTML5 Canvas · Web Audio · GitHub Pages
+
+[![Play MathsToons](https://img.shields.io/badge/%E2%96%B6%20Play-MathsToons-58a6ff?style=flat-square&labelColor=0d1117)](https://princekushw.github.io/MathsToons/)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -235,6 +285,8 @@ repositories are still here; the record is not tidied up.
 - **ClipForge** — the clip editor and one-click publishing to YouTube Shorts and Instagram Reels.
 - **AI Agents with Python 2026** — modules 7 to 18: reliable agents, MCP, embeddings, RAG, LangGraph, evals and deployment.
 - **AI Code Review & PR Assistant** — a GitHub App that reviews pull requests with an LLM *(next build)*.
+- **MathsToons** — more Class 6 chapters for the maths game.
+- **Endless Highway** — an Android build for the Play Store is next.
 - **Dart & Flutter** — the newest language here, and where the next few clients are heading.
 
 ---
